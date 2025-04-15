@@ -6,7 +6,7 @@ First install
 npm install --force
 
 
-First, run the development server:
+Secondly, run the development server:
 
 ```bash
 npm run dev
