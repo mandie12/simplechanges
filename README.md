@@ -3,7 +3,7 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 ## Getting Started
 
 First install 
-npm install --force
+```npm install --force```
 
 
 Secondly, run the development server:
