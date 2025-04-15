@@ -1,0 +1,7 @@
+{
+        "FIRESTORE_COLLECTION_NAME": "coss",
+        "FIRESTORE_DOCUMENT_ID": "system_settings",
+        "PROJECT_ID":  "challenger-oss",
+        "FIRESTORE_DATABASE_ID": "challenger-oss",
+        "NEXT_PUBLIC_MAPBOX_TOKEN": "pk.eyJ1IjoiYnNpbHZpdSIsImEiOiJjbTNuMzRjdTMwenRxMmtxeWU4ZjRwdWpuIn0.KwSjQpCPF9jtwxF8CJnLAQ"
+}

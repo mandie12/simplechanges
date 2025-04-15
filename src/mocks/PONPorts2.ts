@@ -1,0 +1,43 @@
+export const PonPorts2 = {
+  status: "SUCCESS",
+  data: [
+    {
+      parent_name: "IRVI-X-BA.LT2",
+      name: "IRVI-X-BA.LT2.PON2",
+      element_type: "PON Port",
+      has_outage: false,
+      summary: {
+        snapshot_timestamp: "2025-03-20T15:55:00Z",
+        element_name: "IRVI-X-BA.LT2.PON2",
+        total_connected_devices: 4,
+        connected_devices_offline: 0,
+        total_home_passed: 0,
+        supported_home_passed: 64,
+        has_parent_alarm: true,
+        has_child_alarm: false,
+        tickets: [],
+        alarms: [],
+      },
+      details: null,
+    },
+    {
+      parent_name: "IRVI-X-BA.LT2",
+      name: "IRVI-X-BA.LT2.PON3",
+      element_type: "PON Port",
+      has_outage: false,
+      summary: {
+        snapshot_timestamp: "2025-03-20T15:55:00Z",
+        element_name: "IRVI-X-BA.LT2.PON3",
+        total_connected_devices: 4,
+        connected_devices_offline: 0,
+        total_home_passed: 0,
+        supported_home_passed: 64,
+        has_parent_alarm: true,
+        has_child_alarm: false,
+        tickets: [],
+        alarms: [],
+      },
+      details: null,
+    },
+  ],
+};

@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 6% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 4%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 4%;
+    --primary: 281 50% 31%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 6% 10%;
+    --muted: 183 100% 96%;
+    --muted-foreground: 240 4% 46%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 240 6% 10%;
+    --destructive: 0 91% 46%;
+    --destructive-foreground: 0 86% 97%;
+    --border: 213 27% 84%;
+    --input: 213 27% 84%;
+    --ring: 240 6% 10%;
+    --radius: 0.375rem;
+    --chart-1: 142 76% 36%;
+    --chart-2: 142 71% 45%;
+    --chart-3: 48 96% 53%;
+    --chart-4: 221 83% 53%;
+    --chart-5: 38 92% 50%;
+    --sidebar-foreground: 240 5% 26%;
+    --sidebar-background: 0, 0%, 100%;
+    --sidebar-primary: 240 6% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 5% 96%;
+    --sidebar-accent-foreground: 240 6% 10%;
+    --sidebar-border: 215 20% 65%;
+    --sidebar-ring: 240 5% 65%;
+  }
+
+  .dark {
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 4%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 4%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 6% 10%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 240 4% 16%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 86% 97%;
+    --border: 240 4% 16%;
+    --input: 240 4% 16%;
+    --ring: 240 5% 84%;
+    --radius: 0.375rem;
+    --chart-1: 220 70% 50%;
+    --chart-2: 335 78% 42%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 160 60% 45%;
+    --sidebar-background: 240 6% 10%;
+    --sidebar-foreground: 240 5% 96%;
+    --sidebar-primary: 281 50% 31%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 4% 16%;
+    --sidebar-accent-foreground: 240 5% 96%;
+    --sidebar-border: 240 4% 16%;
+    --sidebar-ring: 240 5% 84%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.marker:after {
+  content: "";
+  width: 21px;
+  height: 21px;
+  margin: 7px 0 0 8px;
+  background: #fff;
+  position: absolute;
+  border-radius: 50%;
+}
+
+.mapboxgl-marker:hover .custom-popup {
+  display: block;
+  z-index: 40;
+}
+.mapboxgl-marker:hover {
+  z-index: 40;
+}
+.custom-popup::before {
+  content: "";
+  left: -10px;
+  top: 40px;
+  border-top: 10px solid #0000;
+  border-right: 10px solid #fff;
+  border-bottom: 10px solid #0000;
+  @apply shadow-md absolute;
+}
